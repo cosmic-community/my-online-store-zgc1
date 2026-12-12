@@ -8,9 +8,9 @@ export default function Header() {
 
   const navLinks = [
     { label: 'Home', href: '/' },
-    { label: 'Categories', href: '/#categories' },
-    { label: 'Featured Products', href: '/#featured' },
-    { label: 'Customer Reviews', href: '/#reviews' },
+    { label: 'Products', href: '/products' },
+    { label: 'Categories', href: '/categories' },
+    { label: 'Reviews', href: '/reviews' },
   ]
 
   return (
